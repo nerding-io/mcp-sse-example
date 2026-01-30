@@ -55,8 +55,7 @@ BRAVE_API_KEY=your_api_key_here
 
 ```bash
 # Build and start the server
-npm run build
-npm run start
+npm start
 ```
 
 The MCP SSE server will be available at `http://localhost:3001`.

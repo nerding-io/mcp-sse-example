@@ -5,6 +5,7 @@
   "scripts": {
     "build": "tsc",
     "postbuild": "cp -r src/texts dist/",
+    "prestart": "npm run build",
     "start": "node dist/server.js",
     "dev": "NODE_OPTIONS=\"--loader ts-node/esm\" nodemon src/server.ts",
     "test": "NODE_OPTIONS=\"--loader ts-node/esm\" nodemon src/test.ts"
